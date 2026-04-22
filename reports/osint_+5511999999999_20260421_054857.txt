@@ -1,0 +1,16 @@
+╭───────────────────────────── Relatório de Reconhecimento ──────────────────────────────╮
+│ OSINT Collector v2.0                                                                   │
+│ Alvo: +5511999999999 (phone)                                                           │
+│ Duração: 0.0s | Módulos: phone                                                         │
+╰────────────────────────────────────────────────────────────────────────────────────────╯
+                 Telefone                  
+ E.164                   +5511999999999    
+ Internacional           +55 11 99999-9999 
+ País                    São Paulo (BR)    
+ Operadora               Vivo              
+ Timezone                America/Sao_Paulo 
+ Tipo                    Mobile            
+ Válido                  Sim               
+
+⚠  Lei 12.737/2012 | LGPD — Use apenas em ambientes autorizados
+

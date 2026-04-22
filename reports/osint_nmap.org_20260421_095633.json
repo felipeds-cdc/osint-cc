@@ -1,0 +1,220 @@
+{
+  "target": {
+    "value": "nmap.org",
+    "type": "domain"
+  },
+  "started_at": "2026-04-21T09:56:33.539506",
+  "finished_at": "2026-04-21T09:56:54.237378",
+  "modules_run": [
+    "domain",
+    "dns",
+    "subdomains",
+    "http",
+    "emails",
+    "geoip",
+    "files",
+    "social",
+    "security",
+    "ssl",
+    "crtsh"
+  ],
+  "domain": {
+    "domain": "nmap.org",
+    "ip": "50.116.1.184",
+    "reverse_dns": "ack.nmap.org",
+    "whois": {
+      "registrar": "DYNADOT LLC",
+      "creation_date": "1999-01-18T05:00:00+00:00",
+      "expiration_date": "2029-01-18T05:00:00+00:00",
+      "updated_date": "2026-04-10T17:35:09+00:00",
+      "org": "Super Privacy Service LTD c/o Dynadot",
+      "country": "US",
+      "name_servers": [
+        "ns1.linode.com",
+        "ns2.linode.com",
+        "ns3.linode.com",
+        "ns4.linode.com",
+        "ns5.linode.com"
+      ],
+      "emails": "abuse@dynadot.com",
+      "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited"
+    }
+  },
+  "dns": {
+    "records": {
+      "A": [
+        "50.116.1.184"
+      ],
+      "AAAA": [
+        "2600:3c01:e000:3e6::6d4e:7061"
+      ],
+      "MX": [
+        "5 ALT2.ASPMX.L.GOOGLE.COM.",
+        "5 ALT1.ASPMX.L.GOOGLE.COM.",
+        "10 ASPMX3.GOOGLEMAIL.COM.",
+        "10 ASPMX2.GOOGLEMAIL.COM.",
+        "1 ASPMX.L.GOOGLE.COM."
+      ],
+      "NS": [
+        "ns1.linode.com.",
+        "ns5.linode.com.",
+        "ns4.linode.com.",
+        "ns3.linode.com.",
+        "ns2.linode.com."
+      ],
+      "TXT": [
+        "\"google-site-verification=SrtYpJGxZzMTcczZG44XtLVK-sEPit9bputDjWc0lF4\"",
+        "\"v=spf1 a mx ptr ip4:50.116.1.184 ip6:2600:3c01::f03c:91ff:fe98:ff4e ip6:2600:3c01:e000:3e6::6d4e:7061 include:_spf.google.com ~all\""
+      ],
+      "SOA": [
+        "ns1.linode.com. hostmaster.nmap.com. 2021000018 14400 14400 1209600 3600"
+      ],
+      "CAA": [
+        "0 issue \"letsencrypt.org\""
+      ]
+    }
+  },
+  "subdomains": {
+    "found": [],
+    "total": 0
+  },
+  "http": {
+    "url": "https://nmap.org",
+    "status_code": 200,
+    "tech_headers": {
+      "Server": "Apache/2.4.6 (CentOS)"
+    },
+    "security_headers": {
+      "X-Frame-Options": "AUSENTE",
+      "Content-Security-Policy": "AUSENTE",
+      "Strict-Transport-Security": "max-age=31536000; preload",
+      "X-XSS-Protection": "AUSENTE",
+      "X-Content-Type-Options": "AUSENTE",
+      "Referrer-Policy": "AUSENTE",
+      "Permissions-Policy": "AUSENTE",
+      "Cross-Origin-Opener-Policy": "AUSENTE",
+      "Cross-Origin-Resource-Policy": "AUSENTE"
+    },
+    "cookies": [],
+    "cookie_issues": [],
+    "redirect_chain": [],
+    "server": "Apache/2.4.6 (CentOS)",
+    "technologies": [
+      "Apache"
+    ]
+  },
+  "emails": {
+    "patterns": [
+      "contato@nmap.org",
+      "contact@nmap.org",
+      "admin@nmap.org",
+      "suporte@nmap.org",
+      "support@nmap.org",
+      "rh@nmap.org",
+      "hr@nmap.org",
+      "ti@nmap.org",
+      "it@nmap.org",
+      "security@nmap.org",
+      "abuse@nmap.org",
+      "postmaster@nmap.org",
+      "webmaster@nmap.org",
+      "info@nmap.org",
+      "financeiro@nmap.org",
+      "noc@nmap.org",
+      "soc@nmap.org",
+      "ciso@nmap.org",
+      "cto@nmap.org",
+      "ceo@nmap.org"
+    ],
+    "whois_emails": [
+      "abuse@dynadot.com"
+    ],
+    "found_in_files": []
+  },
+  "geoip": {
+    "ip": "50.116.1.184",
+    "hostname": "ack.nmap.org",
+    "city": "Fremont",
+    "region": "California",
+    "country": "US",
+    "country_code": "US",
+    "org": "AS63949 Akamai Connected Cloud",
+    "timezone": "America/Los_Angeles",
+    "loc": "37.5483,-121.9886",
+    "maps_url": "https://www.google.com/maps/@37.5483,-121.9886,12z",
+    "infrastructure": "CDN Akamai — IP real pode estar oculto"
+  },
+  "files": {
+    "exposed": [
+      {
+        "url": "https://nmap.org/robots.txt",
+        "status_code": 200,
+        "size": "602",
+        "emails": []
+      },
+      {
+        "url": "https://nmap.org/sitemap.xml",
+        "status_code": 200,
+        "size": "10432",
+        "emails": []
+      }
+    ]
+  },
+  "social": {
+    "profiles": {
+      "LinkedIn": "https://linkedin.com/company/nmap",
+      "GitHub": "https://github.com/nmap",
+      "Twitter/X": "https://twitter.com/nmap",
+      "Instagram": "https://instagram.com/nmap",
+      "Facebook": "https://facebook.com/nmap",
+      "YouTube": "https://youtube.com/@nmap",
+      "TikTok": "https://tiktok.com/@nmap",
+      "Pinterest": "https://pinterest.com/nmap",
+      "Medium": "https://medium.com/@nmap",
+      "Crunchbase": "https://crunchbase.com/organization/nmap",
+      "Reddit": "https://reddit.com/r/nmap",
+      "Glassdoor": "https://glassdoor.com/Overview/Working-at-nmap-EI.htm"
+    },
+    "dorks": [
+      "site:linkedin.com \"nmap.org\"",
+      "site:linkedin.com/in \"nmap\"",
+      "\"@nmap.org\" filetype:pdf",
+      "site:nmap.org filetype:pdf",
+      "site:nmap.org filetype:xls OR filetype:xlsx",
+      "site:nmap.org inurl:admin",
+      "site:nmap.org intitle:\"index of\"",
+      "\"nmap.org\" \"senha\" OR \"password\" OR \"leak\" OR \"vazamento\"",
+      "\"nmap.org\" site:pastebin.com OR site:paste.ee",
+      "\"nmap.org\" site:github.com",
+      "site:nmap.org ext:log OR ext:bak OR ext:old",
+      "intext:\"@nmap.org\" site:linkedin.com",
+      "\"nmap\" \"email\" site:linkedin.com"
+    ]
+  },
+  "security": {
+    "spf": "\"v=spf1 a mx ptr ip4:50.116.1.184 ip6:2600:3c01::f03c:91ff:fe98:ff4e ip6:2600:3c01:e000:3e6::6d4e:7061 include:_spf.google.com ~all\"",
+    "dkim": "google: \"v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvqS0H/T1MGlU+YC3g",
+    "https": true,
+    "issues": [
+      "DMARC ausente — sem política de rejeição de spoofing",
+      "Header de segurança ausente: X-Frame-Options",
+      "Header de segurança ausente: Content-Security-Policy",
+      "Header de segurança ausente: X-XSS-Protection",
+      "Header de segurança ausente: X-Content-Type-Options",
+      "Header de segurança ausente: Referrer-Policy",
+      "Header de segurança ausente: Permissions-Policy",
+      "Header de segurança ausente: Cross-Origin-Opener-Policy",
+      "Header de segurança ausente: Cross-Origin-Resource-Policy"
+    ],
+    "score": 2
+  },
+  "ssl": {
+    "san_names": [],
+    "expired": false,
+    "self_signed": false
+  },
+  "crtsh": {
+    "subdomains": [],
+    "total": 0
+  }
+}

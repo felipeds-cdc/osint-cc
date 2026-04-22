@@ -1,0 +1,26 @@
+{
+  "target": {
+    "value": "+5511999999999",
+    "type": "phone"
+  },
+  "started_at": "2026-04-21T05:48:57.490276",
+  "finished_at": "2026-04-21T05:48:57.500570",
+  "modules_run": [
+    "phone"
+  ],
+  "phone": {
+    "raw_number": "+5511999999999",
+    "formatted_intl": "+55 11 99999-9999",
+    "formatted_e164": "+5511999999999",
+    "formatted_mobile": "",
+    "country_code": 55,
+    "national_number": "11999999999",
+    "region_code": "BR",
+    "location": "São Paulo",
+    "carrier": "Vivo",
+    "timezone": "America/Sao_Paulo",
+    "is_valid": true,
+    "is_possible": true,
+    "number_type": "Mobile"
+  }
+}

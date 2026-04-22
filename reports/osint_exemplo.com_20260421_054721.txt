@@ -1,0 +1,49 @@
+╭───────────────────────────── Relatório de Reconhecimento ──────────────────────────────╮
+│ OSINT Collector v2.0                                                                   │
+│ Alvo: exemplo.com (domain)                                                             │
+│ Duração: 35.9s | Módulos: domain, dns, subdomains, http, emails, geoip, files, social, │
+│ security, ssl, crtsh                                                                   │
+╰────────────────────────────────────────────────────────────────────────────────────────╯
+                     Domínio                     
+ Domínio               exemplo.com               
+ IP                    104.247.81.99             
+ Reverse DNS           N/A                       
+ registrar             1API GmbH                 
+ creation_date         2004-07-23T18:32:33+00:00 
+ expiration_date       2031-07-23T18:32:33+00:00 
+ updated_date          2025-11-22T02:08:07+00:00 
+ org                   REDACTED FOR PRIVACY      
+ country               US                        
+                                           DNS                                            
+┏━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Tipo     ┃ Registro                                                                    ┃
+┡━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ A        │ 104.247.81.99                                                               │
+│ MX       │ 5 mail.h-email.net.                                                         │
+│ NS       │ ns1.parkingcrew.net.                                                        │
+│ NS       │ ns2.parkingcrew.net.                                                        │
+│ TXT      │ "v=spf1 ip6:fd1b:212c:a5f9::/48 -all"                                       │
+│ SOA      │ ns1.parkingcrew.net. hostmaster.exemplo.com. 1771952523 28800 7200 604800   │
+│          │ 86400                                                                       │
+│ CAA      │ 0 issue "letsencrypt.org"                                                   │
+└──────────┴─────────────────────────────────────────────────────────────────────────────┘
+╭───────────────────────────────── Análise de Segurança ─────────────────────────────────╮
+│ Score de exposição: Moderada                                                           │
+│ ⚠ DMARC ausente — sem política de rejeição de spoofing                                 │
+│ ⚠ DKIM ausente nos selectors testados                                                  │
+│ ⚠ HTTPS indisponível ou certificado inválido                                           │
+╰────────────────────────────────────────────────────────────────────────────────────────╯
+                          Geolocalização                           
+ IP              104.247.81.99                                     
+ Cidade          Toronto                                           
+ País            CA (CA)                                           
+ Org/ASN         AS206834 Team Internet AG                         
+ Timezone        America/Toronto                                   
+ Maps            https://www.google.com/maps/@43.7064,-79.3986,12z 
+╭───────────────────────────────── Emails Coletados (2) ─────────────────────────────────╮
+│ abuse@1api.net                                                                         │
+│ twebgroup@yahoo.com                                                                    │
+╰────────────────────────────────────────────────────────────────────────────────────────╯
+
+⚠  Lei 12.737/2012 | LGPD — Use apenas em ambientes autorizados
+

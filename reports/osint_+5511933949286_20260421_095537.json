@@ -1,0 +1,26 @@
+{
+  "target": {
+    "value": "+5511933949286",
+    "type": "phone"
+  },
+  "started_at": "2026-04-21T09:55:37.217714",
+  "finished_at": "2026-04-21T09:55:37.231076",
+  "modules_run": [
+    "phone"
+  ],
+  "phone": {
+    "raw_number": "+5511933949286",
+    "formatted_intl": "+55 11 93394-9286",
+    "formatted_e164": "+5511933949286",
+    "formatted_mobile": "",
+    "country_code": 55,
+    "national_number": "11933949286",
+    "region_code": "BR",
+    "location": "São Paulo",
+    "carrier": "",
+    "timezone": "America/Sao_Paulo",
+    "is_valid": true,
+    "is_possible": true,
+    "number_type": "Mobile"
+  }
+}

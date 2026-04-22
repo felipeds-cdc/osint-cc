@@ -1,0 +1,171 @@
+{
+  "target": {
+    "value": "exemplo.com",
+    "type": "domain"
+  },
+  "started_at": "2026-04-21T05:47:21.258843",
+  "finished_at": "2026-04-21T05:47:57.155555",
+  "modules_run": [
+    "domain",
+    "dns",
+    "subdomains",
+    "http",
+    "emails",
+    "geoip",
+    "files",
+    "social",
+    "security",
+    "ssl",
+    "crtsh"
+  ],
+  "domain": {
+    "domain": "exemplo.com",
+    "ip": "104.247.81.99",
+    "whois": {
+      "registrar": "1API GmbH",
+      "creation_date": "2004-07-23T18:32:33+00:00",
+      "expiration_date": "2031-07-23T18:32:33+00:00",
+      "updated_date": "2025-11-22T02:08:07+00:00",
+      "org": "REDACTED FOR PRIVACY",
+      "country": "US",
+      "name_servers": [
+        "NS1.PARKINGCREW.NET",
+        "NS2.PARKINGCREW.NET"
+      ],
+      "emails": [
+        "abuse@1api.net",
+        "twebgroup@yahoo.com"
+      ],
+      "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited"
+    }
+  },
+  "dns": {
+    "records": {
+      "A": [
+        "104.247.81.99"
+      ],
+      "MX": [
+        "5 mail.h-email.net."
+      ],
+      "NS": [
+        "ns1.parkingcrew.net.",
+        "ns2.parkingcrew.net."
+      ],
+      "TXT": [
+        "\"v=spf1 ip6:fd1b:212c:a5f9::/48 -all\""
+      ],
+      "SOA": [
+        "ns1.parkingcrew.net. hostmaster.exemplo.com. 1771952523 28800 7200 604800 86400"
+      ],
+      "CAA": [
+        "0 issue \"letsencrypt.org\""
+      ]
+    }
+  },
+  "subdomains": {
+    "found": [],
+    "total": 0
+  },
+  "http": {
+    "tech_headers": {},
+    "security_headers": {},
+    "cookies": [],
+    "cookie_issues": [],
+    "redirect_chain": [],
+    "technologies": []
+  },
+  "emails": {
+    "patterns": [
+      "contato@exemplo.com",
+      "contact@exemplo.com",
+      "admin@exemplo.com",
+      "suporte@exemplo.com",
+      "support@exemplo.com",
+      "rh@exemplo.com",
+      "hr@exemplo.com",
+      "ti@exemplo.com",
+      "it@exemplo.com",
+      "security@exemplo.com",
+      "abuse@exemplo.com",
+      "postmaster@exemplo.com",
+      "webmaster@exemplo.com",
+      "info@exemplo.com",
+      "financeiro@exemplo.com",
+      "noc@exemplo.com",
+      "soc@exemplo.com",
+      "ciso@exemplo.com",
+      "cto@exemplo.com",
+      "ceo@exemplo.com"
+    ],
+    "whois_emails": [
+      "abuse@1api.net",
+      "twebgroup@yahoo.com"
+    ],
+    "found_in_files": []
+  },
+  "geoip": {
+    "ip": "104.247.81.99",
+    "hostname": "104.247.81.99",
+    "city": "Toronto",
+    "region": "Ontario",
+    "country": "CA",
+    "country_code": "CA",
+    "org": "AS206834 Team Internet AG",
+    "timezone": "America/Toronto",
+    "loc": "43.7064,-79.3986",
+    "maps_url": "https://www.google.com/maps/@43.7064,-79.3986,12z"
+  },
+  "files": {
+    "exposed": []
+  },
+  "social": {
+    "profiles": {
+      "LinkedIn": "https://linkedin.com/company/exemplo",
+      "GitHub": "https://github.com/exemplo",
+      "Twitter/X": "https://twitter.com/exemplo",
+      "Instagram": "https://instagram.com/exemplo",
+      "Facebook": "https://facebook.com/exemplo",
+      "YouTube": "https://youtube.com/@exemplo",
+      "TikTok": "https://tiktok.com/@exemplo",
+      "Pinterest": "https://pinterest.com/exemplo",
+      "Medium": "https://medium.com/@exemplo",
+      "Crunchbase": "https://crunchbase.com/organization/exemplo",
+      "Reddit": "https://reddit.com/r/exemplo",
+      "Glassdoor": "https://glassdoor.com/Overview/Working-at-exemplo-EI.htm"
+    },
+    "dorks": [
+      "site:linkedin.com \"exemplo.com\"",
+      "site:linkedin.com/in \"exemplo\"",
+      "\"@exemplo.com\" filetype:pdf",
+      "site:exemplo.com filetype:pdf",
+      "site:exemplo.com filetype:xls OR filetype:xlsx",
+      "site:exemplo.com inurl:admin",
+      "site:exemplo.com intitle:\"index of\"",
+      "\"exemplo.com\" \"senha\" OR \"password\" OR \"leak\" OR \"vazamento\"",
+      "\"exemplo.com\" site:pastebin.com OR site:paste.ee",
+      "\"exemplo.com\" site:github.com",
+      "site:exemplo.com ext:log OR ext:bak OR ext:old",
+      "intext:\"@exemplo.com\" site:linkedin.com",
+      "\"exemplo\" \"email\" site:linkedin.com"
+    ]
+  },
+  "security": {
+    "spf": "\"v=spf1 ip6:fd1b:212c:a5f9::/48 -all\"",
+    "https": false,
+    "issues": [
+      "DMARC ausente — sem política de rejeição de spoofing",
+      "DKIM ausente nos selectors testados",
+      "HTTPS indisponível ou certificado inválido"
+    ],
+    "score": 1
+  },
+  "ssl": {
+    "san_names": [],
+    "expired": false,
+    "self_signed": false
+  },
+  "crtsh": {
+    "subdomains": [],
+    "total": 0
+  }
+}

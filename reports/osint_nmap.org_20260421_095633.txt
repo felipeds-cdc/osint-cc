@@ -1,0 +1,90 @@
+╭───────────────────────────── Relatório de Reconhecimento ──────────────────────────────╮
+│ OSINT Collector v2.0                                                                   │
+│ Alvo: nmap.org (domain)                                                                │
+│ Duração: 20.7s | Módulos: domain, dns, subdomains, http, emails, geoip, files, social, │
+│ security, ssl, crtsh                                                                   │
+╰────────────────────────────────────────────────────────────────────────────────────────╯
+                           Domínio                           
+ Domínio               nmap.org                              
+ IP                    50.116.1.184                          
+ Reverse DNS           ack.nmap.org                          
+ registrar             DYNADOT LLC                           
+ creation_date         1999-01-18T05:00:00+00:00             
+ expiration_date       2029-01-18T05:00:00+00:00             
+ updated_date          2026-04-10T17:35:09+00:00             
+ org                   Super Privacy Service LTD c/o Dynadot 
+ country               US                                    
+                                           DNS                                            
+┏━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Tipo     ┃ Registro                                                                    ┃
+┡━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ A        │ 50.116.1.184                                                                │
+│ AAAA     │ 2600:3c01:e000:3e6::6d4e:7061                                               │
+│ MX       │ 5 ALT2.ASPMX.L.GOOGLE.COM.                                                  │
+│ MX       │ 5 ALT1.ASPMX.L.GOOGLE.COM.                                                  │
+│ MX       │ 10 ASPMX3.GOOGLEMAIL.COM.                                                   │
+│ MX       │ 10 ASPMX2.GOOGLEMAIL.COM.                                                   │
+│ MX       │ 1 ASPMX.L.GOOGLE.COM.                                                       │
+│ NS       │ ns1.linode.com.                                                             │
+│ NS       │ ns5.linode.com.                                                             │
+│ NS       │ ns4.linode.com.                                                             │
+│ NS       │ ns3.linode.com.                                                             │
+│ NS       │ ns2.linode.com.                                                             │
+│ TXT      │ "google-site-verification=SrtYpJGxZzMTcczZG44XtLVK-sEPit9bputDjWc0lF4"      │
+│ TXT      │ "v=spf1 a mx ptr ip4:50.116.1.184 ip6:2600:3c01::f03c:91ff:fe98:ff4e        │
+│          │ ip6:2600:3c01:e000:3e6::6d4e:7061 include:_spf.google.com ~all"             │
+│ SOA      │ ns1.linode.com. hostmaster.nmap.com. 2021000018 14400 14400 1209600 3600    │
+│ CAA      │ 0 issue "letsencrypt.org"                                                   │
+└──────────┴─────────────────────────────────────────────────────────────────────────────┘
+                     HTTP                      
+ URL                     https://nmap.org      
+ Status                  200                   
+ Servidor                Apache/2.4.6 (CentOS) 
+ Tecnologias             Apache                
+              Security Headers              
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃ Header                       ┃ Status    ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│ X-Frame-Options              │ ✗ AUSENTE │
+│ Content-Security-Policy      │ ✗ AUSENTE │
+│ Strict-Transport-Security    │ ✓         │
+│ X-XSS-Protection             │ ✗ AUSENTE │
+│ X-Content-Type-Options       │ ✗ AUSENTE │
+│ Referrer-Policy              │ ✗ AUSENTE │
+│ Permissions-Policy           │ ✗ AUSENTE │
+│ Cross-Origin-Opener-Policy   │ ✗ AUSENTE │
+│ Cross-Origin-Resource-Policy │ ✗ AUSENTE │
+└──────────────────────────────┴───────────┘
+╭───────────────────────────────── Análise de Segurança ─────────────────────────────────╮
+│ Score de exposição: Alta                                                               │
+│ ⚠ DMARC ausente — sem política de rejeição de spoofing                                 │
+│ ⚠ Header de segurança ausente: X-Frame-Options                                         │
+│ ⚠ Header de segurança ausente: Content-Security-Policy                                 │
+│ ⚠ Header de segurança ausente: X-XSS-Protection                                        │
+│ ⚠ Header de segurança ausente: X-Content-Type-Options                                  │
+│ ⚠ Header de segurança ausente: Referrer-Policy                                         │
+│ ⚠ Header de segurança ausente: Permissions-Policy                                      │
+│ ⚠ Header de segurança ausente: Cross-Origin-Opener-Policy                              │
+│ ⚠ Header de segurança ausente: Cross-Origin-Resource-Policy                            │
+╰────────────────────────────────────────────────────────────────────────────────────────╯
+                           Geolocalização                           
+ IP              50.116.1.184                                       
+ Cidade          Fremont                                            
+ País            US (US)                                            
+ Org/ASN         AS63949 Akamai Connected Cloud                     
+ Timezone        America/Los_Angeles                                
+ Maps            https://www.google.com/maps/@37.5483,-121.9886,12z 
+ Infra           CDN Akamai — IP real pode estar oculto             
+                Arquivos Expostos (2)                
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━┓
+┃ URL                          ┃ Emails encontrados ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━┩
+│ https://nmap.org/robots.txt  │ —                  │
+│ https://nmap.org/sitemap.xml │ —                  │
+└──────────────────────────────┴────────────────────┘
+╭───────────────────────────────── Emails Coletados (1) ─────────────────────────────────╮
+│ abuse@dynadot.com                                                                      │
+╰────────────────────────────────────────────────────────────────────────────────────────╯
+
+⚠  Lei 12.737/2012 | LGPD — Use apenas em ambientes autorizados
+

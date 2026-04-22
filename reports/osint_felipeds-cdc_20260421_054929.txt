@@ -1,0 +1,22 @@
+╭───────────────────────────── Relatório de Reconhecimento ──────────────────────────────╮
+│ OSINT Collector v2.0                                                                   │
+│ Alvo: felipeds-cdc (username)                                                          │
+│ Duração: 6.0s | Módulos: username                                                      │
+╰────────────────────────────────────────────────────────────────────────────────────────╯
+       Username: @felipeds-cdc (9 encontrados)       
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Plataforma ┃ URL                                  ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ GitHub     │ https://github.com/felipeds-cdc      │
+│ Twitter/X  │ https://twitter.com/felipeds-cdc     │
+│ Instagram  │ https://instagram.com/felipeds-cdc   │
+│ TikTok     │ https://tiktok.com/@felipeds-cdc     │
+│ Reddit     │ https://reddit.com/user/felipeds-cdc │
+│ Pinterest  │ https://pinterest.com/felipeds-cdc   │
+│ Twitch     │ https://twitch.tv/felipeds-cdc       │
+│ Telegram   │ https://t.me/felipeds-cdc            │
+│ PyPI       │ https://pypi.org/user/felipeds-cdc   │
+└────────────┴──────────────────────────────────────┘
+
+⚠  Lei 12.737/2012 | LGPD — Use apenas em ambientes autorizados
+
